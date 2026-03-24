@@ -1,0 +1,36 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #333;
+  width: 30rem;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin: 10px 0 0 10px;
+}
+
+.item-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #333;
+  padding: 10px 10px 15px 10px;
+  text-align: center;
+  margin: 10px;
+  gap: 5px;
+  list-style: none;
+}
+.item-list > li {
+  border: 1px solid #333;
+}
+.total-count {
+  border: 1px solid #333;
+  text-align: center;
+  margin: 10px;
+}
+li:hover {
+  color: #fff;
+  background-color: #333;
+}

@@ -1,0 +1,31 @@
+.grid-layout {
+  width: 500px;
+  height: 500px;
+  gap: 10px;
+  display: grid;
+
+  grid-template-rows: 150px 1fr 200px;
+  grid-template-columns: minmax(50px, auto) 1fr minmax(80px, auto);
+}
+
+.grid-layout > .top-header {
+  /*가로로 병합*/
+  grid-column: 1/4;
+  /* grid-column-start: 1;
+  grid-column-end: 4; */
+  background-color: beige;
+}
+
+.grid-layout > .footer {
+  grid-column-start: 2;
+  grid-column-end: 4;
+  background-color: aquamarine;
+}
+
+.grid-layout > .aside {
+  /*세로 병합*/
+  grid-row: 2/4;
+  /* grid-row-start: 2;
+  grid-row-end: 4; */
+  background-color: brown;
+}

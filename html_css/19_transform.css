@@ -1,0 +1,108 @@
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #f14c4c;
+  margin: 10px;
+}
+
+.translate {
+  background-color: aqua;
+  /*박스 이동 translate(x,y);*/
+  transform: translate(100px, 100px);
+}
+
+.scale {
+  /*박스 크기 조정 scale(x,y)*/
+  background-color: bisque;
+  transform: scale(2, 2) translate(150px, 150px);
+}
+
+.rotate {
+  background-color: blueviolet;
+  /*박스 회전 rotate(회전각 <-deg,turn)*/
+  /* transform: rotate(45deg); */
+  transform: rotate(0.125turn);
+}
+
+.invert {
+  background-color: blue;
+  /* transform: scale(-1, 1); */
+  transform: rotate(180deg);
+}
+
+.change-color {
+  transition: background-color 0.5s;
+}
+
+.change-color:hover {
+  background-color: #fff;
+}
+
+.change-scale:hover {
+  background-color: rgb(223, 166, 80);
+  transform: scale(2, 2);
+}
+.change-scale {
+  transition:
+    transform 3s 3s,
+    background-color 3s;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  vertical-align: bottom;
+}
+
+.change-rotate {
+  transition: transform 0.5s;
+}
+.change-rotate:hover {
+  transform: rotate(360deg);
+}
+
+.animate-rotate {
+  overflow: hidden;
+  transform: translate(150px, -200px);
+}
+.animate-rotate:hover {
+  animation: dino-rotate-and-scale 0.5s infinite linear;
+}
+
+@keyframes dino-rotate-and-scale {
+  0% {
+    transform: translate(150px, -200px) rotate(0deg) scale(1, 1);
+    border-radius: 0px;
+  }
+  50% {
+    transform: translate(150px, -200px) rotate(180deg) scale(2, 2);
+    border-radius: 50%;
+  }
+  100% {
+    transform: translate(150px, -200px) rotate(360deg) scale(1, 1);
+    border-radius: 0px;
+  }
+}
+
+@keyframes dino-rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.hover-me {
+  border-radius: 0.5rem;
+  overflow: visible;
+  transform: translate(150px, -200px);
+}
+
+.hover-me > img {
+  transition: transform 0.2s;
+}
+
+.hover-me:hover img {
+  transform: scale(1.2, 1.2) rotate(3deg);
+}

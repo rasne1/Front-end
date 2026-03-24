@@ -1,0 +1,36 @@
+.grid-layout > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-layout {
+  display: grid;
+  gap: 10px;
+  width: 62.5rem;
+  height: 62.5rem;
+  grid-template-columns: 150px 1fr 150px;
+  grid-template-rows: 150px 1fr 20px 150px;
+}
+
+.header {
+  grid-column: 1/-1;
+  background-color: antiquewhite;
+}
+.sidebar1 {
+  background-color: aquamarine;
+}
+.content {
+  background-color: brown;
+}
+.sidebar2 {
+  background-color: aqua;
+}
+.emty {
+  grid-column: 1/-1;
+  background-color: blueviolet;
+}
+.footer {
+  grid-column: 1/-1;
+  background-color: rgb(233, 164, 74);
+}

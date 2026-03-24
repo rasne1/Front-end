@@ -1,0 +1,36 @@
+.grid {
+  width: 100%;
+  border-top: 2px solid #ddd;
+  border-bottom: 2px solid #ddd;
+  border-collapse: collapse;
+}
+
+.grid > thead {
+  background-color: #fff;
+}
+
+.grid > thead > tr > th {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  border-right: 1px dashed #eee;
+}
+.grid > thead > tr > th:last-child {
+  border-right: 0;
+}
+.grid > tbody > tr:nth-child(odd) {
+  background-color: #f3f3f3;
+}
+
+.grid > tbody > tr:hover {
+  background-color: #d3d3d3;
+}
+
+.grid > tbody > tr > td {
+  padding: 10px 0 10px 10px;
+  border-bottom: 1px solid #ddd;
+  border-right: 1px dashed #ddd;
+}
+
+.grid > tbody > tr > td:last-child {
+  border-right: 0;
+}

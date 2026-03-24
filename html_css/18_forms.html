@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Forms</title>
+    <link rel="stylesheet" type="text/css" href="./18_forms.css" />
+  </head>
+  <body>
+    <div class="grid">
+      <label for="email">이메일</label>
+      <input id="email" type="email" />
+
+      <label for="user-password">비밀번호</label>
+      <input id="user-password" type="password" />
+
+      <label for="male">성별</label>
+      <div>
+        <input type="radio" name="gender" id="male" />
+        <label for="male">남</label>
+        <input type="radio" name="gender" id="female" />
+        <label for="female">여</label>
+      </div>
+
+      <label>가입경로</label>
+      <div>
+        <input type="checkbox" name="channel" id="instagram" />
+        <label for="instagram">인스타그램</label>
+        <input type="checkbox" name="channel" id="people" />
+        <label for="people">지인소개</label>
+        <input type="checkbox" name="channel" id="x" />
+        <label for="x">X(구트위터)</label>
+        <input type="checkbox" name="channel" id="tube" />
+        <label for="tube">유투브</label>
+      </div>
+      <label for="jobs">직업</label>
+      <select id="jobs">
+        <option>(선택)</option>
+        <option>관련산업종사자</option>
+        <option>일반인</option>
+        <option>학생</option>
+        <option>기타</option>
+      </select>
+      <label for="other">하고 싶은 말</label>
+      <textarea id="other"></textarea>
+    </div>
+  </body>
+</html>

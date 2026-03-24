@@ -1,0 +1,466 @@
+* {
+  box-sizing: border-box;
+}
+
+/*----------header-----------*/
+
+img {
+  width: 100px;
+  margin-top: 5px;
+  padding: 0;
+}
+
+.logo-img {
+  display: inline-block;
+  margin: 10px;
+}
+
+.header-fixed {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  right: 0;
+  padding-top: 10px;
+  margin: -10px auto 10px auto;
+  background-color: #fff;
+  z-index: 99999;
+}
+
+.header {
+  position: relative;
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+  vertical-align: top;
+}
+
+.content-navigator {
+  position: absolute;
+  display: inline-block;
+  font-size: 16px;
+  margin-top: -10px;
+  left: 18%;
+}
+
+.content-navigator > ul > li {
+  list-style: none;
+  padding: 5px;
+  margin: 0;
+  display: inline-block;
+  text-align: center;
+}
+
+.header > .content-navigator > ul > li {
+  margin-right: 20px;
+}
+
+.header > .content-navigator > ul > li::after {
+  content: "V";
+  margin-left: 10px;
+}
+
+.header > .content-navigator > ul > li:last-child {
+  text-decoration: underline;
+}
+
+.header > .content-navigator > ul > li:last-child::after {
+  content: "";
+}
+
+.learn::before {
+  content: "Learn";
+  padding-left: 25px;
+  display: inline-block;
+  background-image: url(https://developer.mozilla.org/static/client/graduation-cap.c7aa0f3430c53718.svg);
+  background-repeat: no-repeat;
+  background-size: 20px 20px;
+  background-position: 0px 5px;
+}
+
+.tools::before {
+  content: "Tools";
+  padding-left: 25px;
+  display: inline-block;
+  background-image: url(https://developer.mozilla.org/static/client/wrench.a3caa7312a364b47.svg);
+  background-repeat: no-repeat;
+  background-size: 20px 20px;
+  background-position: 0px 5px;
+}
+
+.search {
+  width: 70px;
+  height: 40px;
+  display: inline-block;
+  position: absolute;
+  right: 34px;
+  top: 3px;
+}
+
+.log-out {
+  width: 18px;
+  height: 18px;
+  display: inline-block;
+  position: absolute;
+  right: 0;
+  top: 12px;
+}
+
+.header
+  > .content-navigator
+  > ul
+  > li:not(.learn):not(.tools):not(.about):hover {
+  background-color: rgb(181, 228, 255);
+  width: auto;
+  color: #333;
+}
+
+.header > .content-navigator > ul > li.learn:hover {
+  background-color: rgb(255, 201, 150);
+  color: #333;
+}
+
+.header > .content-navigator > ul > li.tools:hover {
+  background-color: rgb(216, 180, 250);
+  color: #333;
+}
+
+.header > .content-navigator > ul > li.about:hover {
+  background-color: rgb(193, 254, 187);
+  color: #333;
+}
+
+.search:hover {
+  padding: 5px;
+  border-radius: 5px;
+  background-color: rgba(172, 170, 170, 0.525);
+  color: #333;
+}
+
+.log-out:hover {
+  padding: 5px;
+  background-color: rgba(172, 170, 170, 0.525);
+  color: #333;
+}
+
+/*----------sub-header-----------*/
+
+.sub-header {
+  display: inline-block;
+  background-color: rgba(128, 128, 128, 0.41);
+  border-top: 1px solid #767474ae;
+  border-bottom: 1px solid #767474ae;
+  width: 100%;
+  height: 30px;
+}
+
+.sub-header-align {
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.sub-header > .sub-header-align > a {
+  display: inline-block;
+  margin: 2px 0;
+  text-align: left;
+}
+
+.sub-header > .sub-header-align > a::after {
+  content: ">";
+  margin-left: 10px;
+}
+
+.sub-header > .sub-header-align > a:last-of-type::after {
+  content: "";
+}
+
+a {
+  color: #000000;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.theme {
+  position: absolute;
+  display: inline-block;
+  padding-left: 30px;
+  right: 15%;
+}
+
+.language {
+  position: absolute;
+  display: inline-block;
+  padding-left: 30px;
+  right: 10%;
+}
+
+.theme {
+  content: "Theme";
+  background-image: url(https://developer.mozilla.org/static/ssr/sun.1d7c3ad7bf6fc390.svg);
+  background-repeat: no-repeat;
+  background-size: 20px 20px;
+  background-position: 0 3px;
+}
+
+.language {
+  content: "한국어";
+  background-image: url(https://developer.mozilla.org/static/ssr/languages.dcba936080e5be86.svg);
+  background-repeat: no-repeat;
+}
+
+.theme:hover,
+.language:hover {
+  background-color: rgb(118, 117, 116);
+  padding: 1px;
+  padding-left: 30px;
+}
+
+/*----------left-side-scroll-----------*/
+
+.scroll-lay-out {
+  display: flex;
+  max-width: 1500px;
+  width: 100%;
+  margin: 0 auto;
+  padding-top: 90px;
+}
+
+.side-scroll {
+  position: fixed;
+  width: 260px;
+  top: 100px;
+  height: 850px;
+  overflow-y: auto;
+}
+
+.side-scroll > .back {
+  position: sticky;
+  width: 100%;
+  top: 0px;
+  background-color: #fff;
+}
+
+.side-scroll > .back > .filter {
+  background-color: #fff;
+  width: 190px;
+  padding-top: 10px;
+  z-index: 10;
+}
+
+.side-scroll > .back > .filter::before {
+  content: "Filter";
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding-left: 30px;
+  display: block;
+  background-image: url(https://developer.mozilla.org/static/ssr/filter.b77a4ccbfb57e2ef.svg);
+  background-repeat: no-repeat;
+  background-size: 20px 20px;
+  background-position: 3px;
+}
+
+.side-scroll > ul > li.eng::after {
+  vertical-align: 7px;
+  padding-left: 2px;
+  content: "(영어)";
+  display: inline-block;
+  font-size: 11px;
+}
+
+.side-scroll > ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-scroll > ul > li {
+  text-align: left;
+  padding-bottom: 10px;
+  overflow: hidden;
+}
+
+.side-scroll > ul > li.in {
+  margin-left: 20px;
+}
+
+.side-scroll > ul > li > span {
+  font-weight: 600;
+}
+
+.side-scroll > ul > li:hover {
+  text-decoration: underline;
+  color: #3741f3;
+}
+
+/*----------center-contents-----------*/
+
+.content {
+  flex: 1;
+  padding: 0 30px 0 250px;
+}
+
+.article-lay-out {
+  margin: 5px 40px;
+}
+
+.content > .article-lay-out > .trans-info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 130px;
+  border-left: 3px solid #3741f3;
+  background-color: rgba(204, 215, 255, 0.729);
+  border-radius: 3px;
+  padding: 20px 0 0 60px;
+  font-size: 16px;
+}
+
+.content > .article-lay-out > .trans-info {
+  background-image: url(https://developer.mozilla.org/static/client/info.d40b80f84482feba.svg);
+  background-repeat: no-repeat;
+  background-size: 18px 18px;
+  background-position: 20px 25px;
+}
+
+.button {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: row;
+  margin-top: 10px;
+  margin-right: 20px;
+}
+
+.view-eng {
+  align-self: flex-end;
+  margin-top: auto;
+  border: 1px solid #333;
+  padding: 6px;
+  border-radius: 5px;
+  background-color: #333;
+  color: #fff;
+  font-size: 14px;
+}
+
+.al-eng {
+  align-self: flex-end;
+  padding: 6px;
+  margin-left: 10px;
+}
+
+.content > .article-lay-out > .article span,
+.trans-info span {
+  color: rgba(113, 113, 249, 0.821);
+  text-decoration: underline;
+}
+
+.article-lay-out > .article {
+  width: 100%;
+  font-size: 16px;
+}
+
+.article-lay-out > .article > table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: left;
+}
+
+.element {
+  border: 1px;
+  background-color: #d6d6d63a;
+}
+
+tr:nth-child(even) {
+  background: #f6f6f6;
+}
+
+.content > .article-lay-out > .article span:not(.no-under-line):hover {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.view-eng:hover {
+  background-color: #1111118a;
+}
+
+.al-eng:hover {
+  background-color: #b7b6b6d9;
+}
+
+/*----------right-side-bar-----------*/
+
+.sub-side-bar {
+  width: 250px;
+  position: sticky;
+  top: 70px;
+  align-self: flex-start;
+}
+
+.sub-side-bar > h3 {
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.sub-side-bar > ul {
+  padding-left: 0px;
+}
+
+.sub-side-bar > ul > li {
+  list-style-type: none;
+  margin-left: 0px;
+  font-size: 16px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  border-left: 1px solid #8181817e;
+}
+
+.sub-side-bar > ul > li.main-root,
+.sub-side-bar > ul > li.meta-date {
+  border-left: 2px solid #3741f3;
+  padding-left: 0;
+  padding-bottom: 0;
+}
+
+.sub-side-bar > ul > li.main-root span,
+.sub-side-bar > ul > li.meta-date span {
+  display: inline-block;
+  background-color: #c2e3fac0;
+  padding: 0px 10px 0px 10px;
+  margin: 0;
+  color: #000;
+  text-decoration: none;
+}
+
+.sub-side-bar > ul > li.main-root:hover span,
+.sub-side-bar > ul > li.meta-date:hover span {
+  text-decoration: underline;
+}
+
+.sub-side-bar > ul > li:hover {
+  text-decoration: underline;
+  color: #3741f3;
+}
+
+/*----------responsive-----------*/
+@media (max-width: 1200px) {
+  .side-scroll {
+    display: none;
+  }
+  .content-navigator {
+    display: none;
+  }
+  .sub-side-bar {
+    order: -1;
+  }
+  .content {
+    margin-left: 10px;
+    padding-left: 30px;
+  }
+}

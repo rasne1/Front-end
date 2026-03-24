@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="./18_naver_form.css" />
+  </head>
+  <body>
+    <div class="form">
+      <div class="basic-info">
+        <label for="user-id">i</label>
+        <input type="text" class="user-id" placeholder="아이디" />
+        <span>@naver.com</span>
+
+        <label for="user-password">p</label>
+        <input type="text" class="user-password" placeholder="비밀번호" />
+        <span>👀</span>
+
+        <label for="user-email">📫</label>
+        <input
+          type="text"
+          class="user-email"
+          placeholder="[선택] 이메일주소 (비밀번호 찾기 등 본인 확인용)"
+        />
+      </div>
+      <div class="personal-info">
+        <label for="user-name">🧑</label>
+        <input type="text" class="user-name" placeholder="이름" />
+
+        <label for="user-birth">🗓</label>
+        <input type="text" class="user-birth" placeholder="생년월일 8자리" />
+
+        <label for="user-telcop">📱</label>
+        <select id="user-telcop" placeholder="통신사 선택">
+          <option>SKT</option>
+          <option>KT</option>
+          <option>LG</option>
+          <option>SKT알뜰폰</option>
+          <option>KT알뜰폰</option>
+          <option>LG알뜰폰</option>
+        </select>
+        <div class="select">
+          <div class="gender">
+            <input type="radio" name="gender" id="male" />
+            <label for="male">남자</label>
+            <input type="radio" name="gender" id="female" />
+            <label for="female">여자</label>
+          </div>
+          <div class="country">
+            <input type="radio" name="country" id="local" />
+            <label for="local">내국인</label>
+            <input type="radio" name="country" id="foreigner" />
+            <label for="foreigner">외국인</label>
+          </div>
+        </div>
+      </div>
+      <div class="tel-info">
+        <label for="user-tel-number">🗓</label>
+        <input type="text" class="user-tel-number" placeholder="휴대전화번호" />
+      </div>
+      <div class="agreement-info">
+        <input type="checkbox" id="agreement" />
+        <label for="agreement">[필수]인증 약관전체동의</label>
+      </div>
+    </div>
+  </body>
+</html>

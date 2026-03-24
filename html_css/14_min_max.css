@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  font-size: 0px;
+}
+
+.item-a {
+  display: inline-block;
+  width: 50%;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  min-width: 400px;
+  max-width: 700px;
+}
+
+.item-b {
+  display: inline-block;
+  width: 50vw;
+  border: 0.016rem solid #ccc;
+  font-size: 16px;
+  height: 100%;
+  min-height: 3.125rem;
+  max-height: 12.5rem;
+  overflow: auto;
+}

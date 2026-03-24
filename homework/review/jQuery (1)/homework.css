@@ -1,0 +1,27 @@
+div,
+p {
+  border: 1px solid #000;
+  padding: 1rem;
+  margin: 1rem;
+  width: 10rem;
+  height: 2rem;
+}
+
+.wrapper,
+.option,
+.box,
+.totalBox {
+  width: auto;
+  height: auto;
+}
+
+.option {
+  border: none;
+  display: flex;
+  flex-direction: row;
+}
+
+.hover:hover {
+  color: #fff;
+  background-color: #000;
+}

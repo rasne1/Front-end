@@ -1,0 +1,72 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 600px;
+  margin: 0 auto;
+  gap: 0.625rem;
+}
+
+.form > .basic-info {
+  display: grid;
+  grid-template-columns: 3.125rem 1fr minmax(3.125rem, auto);
+  border: 1px solid #ddd;
+  align-items: center;
+}
+.basic-info > .line {
+  border: 1px solid #333;
+}
+.basic-info > * {
+  border-bottom: 1px solid #333;
+}
+
+input[type="text"],
+input[type="radio"],
+input[type="checkbox"] {
+  border: none;
+}
+
+.form > .personal-info {
+  display: grid;
+  grid-template-columns: 3.125rem 1fr;
+  border: 1px solid #ddd;
+}
+
+.select {
+  display: flex;
+  grid-column: 1/3;
+  margin: 0 auto;
+  justify-content: space-evenly;
+}
+
+.gender,
+.country {
+  display: flex;
+}
+
+.country {
+  padding-left: 50px;
+}
+
+.form > .tel-info,
+.form > .agreement-info {
+  border: 1px solid #ddd;
+}
+
+input[type="radio"] + label {
+  display: inline-block;
+  border: 1px solid #333;
+}
+
+input[type="radio"] {
+  display: none;
+}
+
+input[type="radio"]:checked + label {
+  border: 1px solid greenyellow;
+}
+
+input[type="text"],
+input[type="radio"],
+input[type="checkbox"] {
+  outline: 0;
+}

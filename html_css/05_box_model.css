@@ -1,0 +1,25 @@
+.content-box {
+  /* box-sizing : content-box*/
+  /* box 너비 지정. */
+  width: 500px;
+  background-color: #707002;
+  /* padding ==> content와 테두리 사이의 여백 */
+  /*       top right bottom left*/
+  padding: 5px 12px 7px 3px;
+  border: 10px solid #000000;
+  /*box model의 크기와 관계 없음.
+  box들을 떨어트리는 용도. */
+
+  margin: 10px 20px 30px 40px;
+}
+
+.border-box {
+  /*박스의 크기 기준을 border로 지정한다 */
+  box-sizing: border-box;
+
+  width: 500px;
+  background-color: #ff00ff;
+  padding: 5px 12px 7px 3px;
+  border: 10px solid #000000;
+  margin: 10px 20px 30px 40px;
+}
